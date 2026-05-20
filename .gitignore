@@ -1,0 +1,22 @@
+# Python virtual environment and cache
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Logs and status files
+*.log
+INSTANCE_CREATED
+
+# OCI Private/Public Keys and configs
+oci_config
+*.pem
+*.ppk
+Chaves_Publicas.txt
+id_rsa
+id_rsa.pub
+
+# OS specific files
+.DS_Store
+Thumbs.db
